@@ -1,0 +1,89 @@
+# ==============================
+# Python
+# ==============================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+
+# ==============================
+# Virtual environments
+# ==============================
+.venv/
+venv/
+env/
+ENV/
+virtualenv/
+
+# ==============================
+# Jupyter
+# ==============================
+.ipynb_checkpoints/
+
+# ==============================
+# IDEs and editors
+# ==============================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ==============================
+# OS files
+# ==============================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==============================
+# Logs
+# ==============================
+*.log
+logs/
+log/
+
+# ==============================
+# Model checkpoints
+# ==============================
+*.ckpt
+*.checkpoint
+*.pt
+*.pth
+*.h5
+*.hdf5
+*.keras
+*.model
+checkpoints/
+saved_models/
+weights/
+
+# ==============================
+# Generated results
+# ==============================
+results/
+result/
+runs/
+outputs/
+wandb/
+tensorboard/
+
+# ==============================
+# Generated datasets and data
+# ==============================
+data/
+Dataset/
+dataset/
+datasets/
+
+# ==============================
+# Temporary files
+# ==============================
+tmp/
+temp/
+.cache/
+cache/
